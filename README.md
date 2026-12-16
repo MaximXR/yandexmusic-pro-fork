@@ -2,6 +2,15 @@
 
 [Русский](#русский) | [English](#english)
 
+> [!IMPORTANT]
+> **Репозиторий больше не поддерживается / Repository No Longer Maintained**
+>
+> **RU:** Этот форк создавался изначально для передачи исправлений автору оригинального расширения `yandexmusic.pro`, чтобы разработчик мог забрать наработки себе. Новая самостоятельная разработка (без сторонних трекеров, с поддержкой Яндекс Музыки и Mail.ru Music, компактным popup настроек и подпапками альбомов) ведётся здесь:
+> 👉 **[MaximXR/MXR-Audio-Downloader](https://github.com/MaximXR/MXR-Audio-Downloader)**
+>
+> **EN:** This fork was originally created so the upstream `yandexmusic.pro` author could adopt these fixes. Active development of the standalone extension (zero third-party trackers, Yandex Music & Mail.ru Music support, inline popup UI, and album subfolders) has moved to:
+> 👉 **[MaximXR/MXR-Audio-Downloader](https://github.com/MaximXR/MXR-Audio-Downloader)**
+
 ---
 
 ## Русский
