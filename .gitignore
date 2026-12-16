@@ -1,0 +1,9 @@
+*.log
+*.env*
+*.zip
+.agents/
+drafts/
+release_notes.md
+node_modules/
+dist/
+out/
